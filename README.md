@@ -1,5 +1,7 @@
 # Pokemon colorscripts
 
+> This repository is a GitHub fork of the original [pokemon-colorscripts](https://gitlab.com/phoneybadger/pokemon-colorscripts) project by [phoneybadger](https://gitlab.com/phoneybadger) on GitLab.
+
 A script to print out images of pokemon to the terminal. Inspired by
 [DT's colorscripts compilation](https://gitlab.com/dwt1/shell-color-scripts)
 
